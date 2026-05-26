@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Special Gift ❤️</title>
+
+<style>
+
+body{
+    margin:0;
+    padding:0;
+    background:black;
+    color:white;
+    font-family:Arial;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    overflow:hidden;
+}
+
+.container{
+    text-align:center;
+}
+
+.gift-box{
+    font-size:120px;
+    animation:bounce 1.5s infinite;
+}
+
+@keyframes bounce{
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+}
+
+h1{
+    color:gold;
+    margin-top:20px;
+}
+
+input{
+    margin-top:20px;
+    padding:15px;
+    width:250px;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+    text-align:center;
+}
+
+button{
+    margin-top:20px;
+    padding:15px 30px;
+    border:none;
+    border-radius:30px;
+    background:gold;
+    color:black;
+    font-size:18px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.hidden{
+    display:none;
+}
+
+img{
+    width:350px;
+    margin-top:20px;
+    border-radius:20px;
+    box-shadow:0 0 25px red;
+}
+
+.message{
+    margin-top:20px;
+    font-size:30px;
+    color:gold;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div id="passwordSection">
+
+<div class="gift-box">🎁</div>
+
+<h1>Enter Password To Open Gift</h1>
+
+<input type="password" id="password" placeholder="Enter Password">
+
+<br>
+
+<button onclick="checkPassword()">
+Unlock Gift ❤️
+</button>
+
+</div>
+
+<div id="giftSection" class="hidden">
+
+<img src="rose.jpg">
+
+<div class="message">
+Apky liye chota sa gift ❤️
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function checkPassword(){
+
+    let pass = document.getElementById("password").value;
+
+    if(pass === "kanwal"){
+
+        document.getElementById("passwordSection").style.display = "none";
+
+        document.getElementById("giftSection").style.display = "block";
+
+    }
+
+    else{
+
+        alert("Wrong Password ❌");
+
+    }
+}
+
+</script>
+
+</body>
+</html>
